@@ -1,9 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hainan-tourism.example/</loc><priority>1.0</priority></url>
-  <url><loc>https://hainan-tourism.example/concept.html</loc><priority>0.9</priority></url>
-  <url><loc>https://hainan-tourism.example/research.html</loc><priority>0.9</priority></url>
-  <url><loc>https://hainan-tourism.example/product.html</loc><priority>0.8</priority></url>
-  <url><loc>https://hainan-tourism.example/recommendations.html</loc><priority>0.8</priority></url>
-  <url><loc>https://hainan-tourism.example/about.html</loc><priority>0.6</priority></url>
+  <url><loc>https://jambul1234.github.io/hainan-tourism/</loc><priority>1.0</priority></url>
+  <url><loc>https://jambul1234.github.io/hainan-tourism/concept.html</loc><priority>0.9</priority></url>
+  <url><loc>https://jambul1234.github.io/hainan-tourism/research.html</loc><priority>0.9</priority></url>
+  <url><loc>https://jambul1234.github.io/hainan-tourism/product.html</loc><priority>0.8</priority></url>
+  <url><loc>https://jambul1234.github.io/hainan-tourism/recommendations.html</loc><priority>0.8</priority></url>
+  <url><loc>https://jambul1234.github.io/hainan-tourism/about.html</loc><priority>0.6</priority></url>
 </urlset>
+
